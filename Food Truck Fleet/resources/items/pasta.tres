@@ -1,0 +1,15 @@
+[gd_resource type="Resource" script_class="Recipe" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://resources/recipe.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+id = &"pasta"
+display_name = "Pasta"
+base_cook_time = 1.8
+base_yield = 1
+base_sell_price = 8.5
+placeholder_color = Color(0.95, 0.8, 0.35, 1)
+unlock_cost = 0.0
+required_ingredient_ids = Array[StringName](["dough", "tomato_sauce", "cheese"])
+required_ingredient_quantities = Array[int]([3, 2, 1])

@@ -1,0 +1,12 @@
+[gd_resource type="Resource" script_class="Location" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://resources/location.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+id = &"taco_truck_alley"
+display_name = "Taco Truck Alley"
+cuisine_name = "Mexican"
+unlock_cost = 0.0
+difficulty = 1.0
+recipe_ids = Array[StringName](["taco", "burrito", "quesadilla", "nachos"])

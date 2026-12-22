@@ -1,0 +1,15 @@
+[gd_resource type="Resource" script_class="Upgrade" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://resources/upgrade.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+id = &"menu_pricing"
+display_name = "Menu Pricing"
+description = "Charge more per item sold."
+base_cost = 30.0
+cost_multiplier = 1.65
+is_percentage = true
+percent_per_level = 0.05
+increases_stat = true
+flat_per_level = 1

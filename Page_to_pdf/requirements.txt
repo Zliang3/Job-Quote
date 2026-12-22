@@ -1,0 +1,7 @@
+Pillow>=10.0.0
+reportlab>=4.0.0
+
+# Required only for --ocr mode. Also requires the Tesseract binary on PATH
+# (e.g. `brew install tesseract` on macOS, `apt install tesseract-ocr` on
+# Debian/Ubuntu) -- pytesseract is just a wrapper around that binary.
+pytesseract>=0.3.10

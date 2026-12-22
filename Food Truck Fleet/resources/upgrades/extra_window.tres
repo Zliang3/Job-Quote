@@ -1,0 +1,15 @@
+[gd_resource type="Resource" script_class="Upgrade" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://resources/upgrade.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+id = &"extra_window"
+display_name = "Extra Window Slot"
+description = "Hold one more finished dish in the window."
+base_cost = 50.0
+cost_multiplier = 2.2
+is_percentage = false
+percent_per_level = 0.05
+increases_stat = true
+flat_per_level = 1

@@ -1,0 +1,15 @@
+[gd_resource type="Resource" script_class="Upgrade" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://resources/upgrade.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+id = &"bulk_buying"
+display_name = "Bulk Buying"
+description = "Cheaper ingredient purchases."
+base_cost = 25.0
+cost_multiplier = 1.6
+is_percentage = true
+percent_per_level = 0.05
+increases_stat = false
+flat_per_level = 1

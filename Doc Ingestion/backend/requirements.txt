@@ -1,0 +1,10 @@
+fastapi
+uvicorn[standard]
+openai
+chromadb
+requests
+beautifulsoup4
+trafilatura
+python-dotenv
+lxml
+pydantic

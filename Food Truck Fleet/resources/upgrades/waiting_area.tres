@@ -1,0 +1,15 @@
+[gd_resource type="Resource" script_class="Upgrade" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://resources/upgrade.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+id = &"waiting_area"
+display_name = "Waiting Area"
+description = "More customers can queue at once."
+base_cost = 40.0
+cost_multiplier = 2.0
+is_percentage = false
+percent_per_level = 0.05
+increases_stat = true
+flat_per_level = 1

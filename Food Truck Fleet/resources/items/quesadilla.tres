@@ -1,0 +1,14 @@
+[gd_resource type="Resource" script_class="Recipe" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://resources/recipe.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+id = &"quesadilla"
+display_name = "Quesadilla"
+base_cook_time = 0.4
+base_yield = 1
+base_sell_price = 3.0
+placeholder_color = Color(0.95, 0.85, 0.45, 1)
+required_ingredient_ids = Array[StringName](["tortilla", "cheese"])
+required_ingredient_quantities = Array[int]([2, 2])
